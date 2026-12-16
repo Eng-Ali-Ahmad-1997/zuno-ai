@@ -30,8 +30,8 @@
 
   // src/sw/sw.ts
   var sw = self;
-  var ASSET_CACHE = `zuno-assets-${"vmvgrz6e4"}`;
-  var PAGE_CACHE = `zuno-pages-${"vmvgrz6e4"}`;
+  var ASSET_CACHE = `zuno-assets-${"vmxqmmj57"}`;
+  var PAGE_CACHE = `zuno-pages-${"vmxqmmj57"}`;
   var OWNED_CACHES = [ASSET_CACHE, PAGE_CACHE];
   sw.addEventListener("activate", (event) => {
     event.waitUntil(
